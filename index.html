@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Swapnil Beauty Clinic - luxury beauty, bridal, skin, hair, and aesthetics in Nepal."
+    />
+    <title>Swapnil Beauty Clinic | Luxury Beauty Nepal</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="hero">
+      <img
+        class="hero__plate"
+        src="./assets/swapnil-editorial-plate.png"
+        alt="Portrait at Swapnil Beauty Clinic"
+      />
+      <div class="hero__veil" aria-hidden="true"></div>
+      <div class="hero__glow" aria-hidden="true"></div>
+
+      <header class="site-header">
+        <a class="wordmark" href="#" aria-label="Swapnil Beauty Clinic home">
+          <img class="wordmark__seal" src="./assets/swapnil-logo-red.png" alt="" />
+        </a>
+
+        <div class="header-actions">
+          <nav class="desktop-nav" aria-label="Primary navigation">
+            <a href="#services">Services</a>
+            <a href="#about">About</a>
+            <a href="#journal">Journal</a>
+            <a href="#contact">Contact</a>
+          </nav>
+          <button class="menu-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="editorial-menu">
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </header>
+
+      <aside class="left-rail" aria-label="Brand detail">
+        <span class="left-rail__label">Luxury Beauty <b>•</b> Nepal</span>
+        <span class="left-rail__line"></span>
+        <span class="monogram" aria-label="Swapnil Beauty Clinic">
+          <img src="./assets/swapnil-logo-red.png" alt="" />
+        </span>
+      </aside>
+
+      <aside class="right-rail" aria-label="Nepal identity detail">
+        <span class="right-rail__seal">✦</span>
+        <span class="right-rail__copy" lang="ne">सौन्दर्य<br />सँगै<br />सेवा</span>
+        <span class="right-rail__line"></span>
+      </aside>
+
+      <section class="hero-copy" aria-labelledby="hero-title">
+        <h1 id="hero-title">
+          <span class="hero-copy__primary">Swapnil</span>
+          <span class="hero-copy__secondary">Beauty Clinic</span>
+        </h1>
+      </section>
+
+      <section class="service-intro" id="services" aria-label="Signature services">
+        <p>We serve total beauty</p>
+        <span class="service-intro__rule"></span>
+        <div class="service-intro__list">
+          <a href="#bridal">Bridal</a><b>•</b>
+          <a href="#skin">Skin</a><b>•</b>
+          <a href="#hair">Hair</a><b>•</b>
+          <a href="#aesthetics">Aesthetics</a>
+        </div>
+      </section>
+
+      <a class="service-cta" href="#services">
+        <span>View Services</span>
+        <i></i>
+        <b aria-hidden="true">
+          <svg viewBox="0 0 24 24">
+            <path d="M5 12h12m-5-5 5 5-5 5"></path>
+          </svg>
+        </b>
+      </a>
+
+      <section class="editorial-menu" id="editorial-menu" aria-hidden="true">
+        <img src="./assets/swapnil-editorial-plate.png" alt="" />
+        <div class="editorial-menu__veil"></div>
+        <div class="editorial-menu__content">
+          <div class="editorial-menu__top">
+            <span class="editorial-menu__eyebrow">Swapnil / Navigation</span>
+            <button class="menu-close" type="button" aria-label="Close menu">
+              <svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"></path></svg>
+            </button>
+          </div>
+          <nav aria-label="Menu navigation">
+            <a href="#services"><small>01</small><span>Services</span><b>↗</b></a>
+            <a href="#about"><small>02</small><span>About</span><b>↗</b></a>
+            <a href="#journal"><small>03</small><span>Journal</span><b>↗</b></a>
+            <a href="#contact"><small>04</small><span>Contact</span><b>↗</b></a>
+          </nav>
+          <p>We serve total beauty.</p>
+        </div>
+      </section>
+    </main>
+    <script src="./script.js"></script>
+  </body>
+</html>
